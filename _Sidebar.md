@@ -8,6 +8,8 @@
 
 **Getting Started**
 * [[Authtorization|Authtorization]]
+* [[Candles|Candles]]
+* [[Buy|Buy]]
 
 **Troubleshooting**
 * [[Troubleshooting|Troubleshooting]]
