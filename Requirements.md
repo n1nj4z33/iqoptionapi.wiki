@@ -6,7 +6,7 @@ You can install it by command:
 $ pip install reuests websocket-client
 ```
 
-or use the requirements.txt:
+or use the `requirements.txt`:
 
 ```
 $ pip install -r requirements.txt
