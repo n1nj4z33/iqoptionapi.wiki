@@ -1,2 +1,2 @@
-* [Installation]()
-* [Usage]()
+* [[Installation|Installation]]
+* [[Usage|Usage]]
