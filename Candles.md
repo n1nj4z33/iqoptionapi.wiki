@@ -11,8 +11,8 @@ candles = api.getcandles(76, 1)
 
 candle information is something like this [1472769660,1309610,1309640,1309640,1309610]
 
-* [0] - candle timestamp 
-* [1] - candle open value
-* [2] - candle close value
-* [3] - candle high value
-* [4] - candle low value
+* `[0] - candle timestamp`
+* `[1] - candle open value`
+* `[2] - candle close value`
+* `[3] - candle high value`
+* `[4] - candle low value`
