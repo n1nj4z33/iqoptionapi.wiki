@@ -6,7 +6,7 @@ ACTIVES = {"EURUSD": 1,
 ```
 
 ```python
-import iqapi.constants as api_constants
+import iqoptionapi.constants as api_constants
 
 api.setactives([1, 76])
 ```
