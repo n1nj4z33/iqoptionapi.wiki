@@ -5,6 +5,7 @@ ACTIVES = {"EURUSD": 1,
            "EURUSD-OTC": 76}
 ```
 
+You can use
 ```python
 api.setactives([1, 76])
 ```
