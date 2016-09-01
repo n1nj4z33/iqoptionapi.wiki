@@ -1,2 +1,5 @@
+* [[Home|Home]]
+Installation
 * [[Installation|Installation]]
-* [[Usage|Usage]]
+Getting Started
+* [[Authtorization|Authtorization]]
