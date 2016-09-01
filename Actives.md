@@ -6,12 +6,11 @@ ACTIVES = {"EURUSD": 1,
 ```
 
 ```python
-import iqoptionapi.constants as api_constants
-
 api.setactives([1, 76])
 ```
 or
 ```
+import iqoptionapi.constants as api_constants
 api.setactives([api_constants.ACTIVES["EURUSD"], api_constants.ACTIVES["EURUSD-OTC"]])
 ```
 
