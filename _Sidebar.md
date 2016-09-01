@@ -6,3 +6,6 @@
 
 **Getting Started**
 * [[Authtorization|Authtorization]]
+
+**Troubleshooting**
+* [[Troubleshooting|Troubleshooting]]
