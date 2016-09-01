@@ -1,5 +1,3 @@
-## Installation
-
 If you want to work with the latest version of iqoptionapi, you can clone it from git.
 
 ```
