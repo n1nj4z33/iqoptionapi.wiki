@@ -9,3 +9,9 @@ And install
 ```
 $ python setup.py install
 ```
+
+or install from pypi using command
+
+```
+pip install iqoptionapi
+```
